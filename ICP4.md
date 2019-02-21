@@ -1,5 +1,5 @@
-### Name:Himabindu Vatsavayi
-### Class id:
+### Name: Himabindu Vatsavayi
+### Class id: 41
 
 ### Python Deep Learning In Class Programming -4
 
@@ -7,18 +7,22 @@
 
 Step by step procedure how code is built:
 
-1.First we implemented Naive Bayes theorem(based on probability) with the help of dataset(iris) provided.
-2.Certain packages which are required to serve the theorem has been installed from packages
-3.Particular dataset is downloaded and read to serve the task. 
-4.Data is split into training and testing data using train_test_split method where test size=0.33 includes that percentage of data is taken for analysis. 
+1. First we implemented Naive Bayes theorem(based on probability) with the help of dataset(iris) provided.
+2. Certain packages which are required to serve the theorem has been installed from packages
+3. Particular data set is downloaded and read to serve the task. 
+4. Data is split into training and testing data using train_test_split method where test size=0.33 includes that percentage of data is taken for analysis. 
 
 Cross Validation:
 
- Cross validation(say binomial, gaussian,multinomial based on the requirement) and for test part multinomial funtion is applied on training data. Later predict function is used to predict values and model test is done for testing data and accuracy score is found out. 
+ Cross validation(say binomial, gaussian,multi nomial based on the requirement) and for test part multinomial funtion is applied on training data. Later predict function is used to predict values and model test is done for testing data and accuracy score is found out. 
 
 ### CODE:
 
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/1.JPG)
+
 ### OUTPUT:
+
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/2.JPG)
 
 The accuaracy is 0.9
 
@@ -30,11 +34,15 @@ All the required packages are imported and downloaded dataset is read and given 
 
 ### CODE
 
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/3.JPG)
+
 Using linear SVM model hence kernel is given as linear and evaluating the model based on training and testing part. 
+
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/4.JPG)
 
 ### OUTPUT
 
-
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/5.JPG)
 
 # TASK-3
 
@@ -43,12 +51,11 @@ model on training data we predict and find out accuracy score for testing data.
 
 ### CODE:
 
-
-
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/6.JPG)
 
 ### OUTPUT:
 
-
+![](https://github.com/himabindu08/Python/blob/master/ICP4/images/7.JPG)
 
 In comparision rbf kernel svm is always MORE ACCURATE than linear SVM
 
